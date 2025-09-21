@@ -1,42 +1,53 @@
 import Card from "./Card";
 
 // ✅ Import images
-import AirPods  from "./assets/airpodspro_3.jpg";
+import AirPods from "./assets/airpodspro_3.jpg";
 import Watch from "./assets/apple_watch_series_11.jpg";
 import Ultra from "./assets/apple_watch_ultra3.jpg";
 import Ipad from "./assets/ipad_air.jpg";
+import watch3 from "./assets/apple_Watch_3.jpg";
 import Tradein from "./assets/iphone_tradein.jpg";
+import applelogo from "../public/apple.png"
 
 function CardList() {
   const cards = [
     {
-      title: "AirPods Pro 3",
+      title:"AirPods Pro 3",
       dec: "The world's best in-ear",
       second: "Active Noise Cancellation.¹",
       date: "Available from 19 Sep",
       btn1: "Learn more",
-      btn2: "Pre-order",
+      btn2: "Buy",
       image: AirPods,
       textColor: "#000",
     },
     {
-      title: "Apple Watch Series 11",
+      title: "WATCH SERIES 11",
       dec: "The ultimate watch for a healthy life.",
       date: "Available 19 Sep",
       btn1: "Learn more",
-      btn2: "Pre-order",
+      btn2: "Buy",
       image: Watch,
       textColor: "#000",
     },
     {
-      title: "Apple Watch Ultra 3",
+      title: "WATCH SE 3",
+      dec: "Walk it. Talk it. Love it.",
+      btn1: "Learn more",
+      btn2: "Buy",
+      image: watch3,
+      textColor: "#000",
+    },
+    {
+      title: "WATCH ULTRA 3",
       dec: "Personal beast.",
       date: "Available 19 Sep",
       btn1: "Learn more",
-      btn2: "Pre-order",
+      btn2: "Buy",
       image: Ultra,
       textColor: "#020202ff",
     },
+
     {
       title: "iPad Air",
       dec: "Now supercharged by the M3 chip.",
@@ -46,17 +57,11 @@ function CardList() {
       image: Ipad,
       textColor: "#000",
     },
+
     {
-      title: "iPhone Trade-In",
+      title:"Trade-In",
       dec: "Upgrade and save. It’s that easy.",
-      btn1: "Get your estimate",
-      image: Tradein,
-      textColor: "#000",
-    },
-    {
-      title: "iPhone Trade-In",
-      dec: "Upgrade and save. It’s that easy.",
-      btn1: "Get your estimate",
+      btn1: " Get your estimate",
       image: Tradein,
       textColor: "#000",
     },
@@ -79,42 +84,6 @@ function CardList() {
 }
 
 export default CardList;
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 // import Card from "./Card";
 // import IwatcAiepods from "./assets/airpodspro_3.jpg";
